@@ -1,3 +1,7 @@
+# Erick Fortunato
+
+**Project type:** GitHub profile
+
 <a href="https://www.erickhtf.com.br">
   <img src="assets/banner.png" alt="Fullstack Developer. Still chasing why things break." width="100%">
 </a>
